@@ -1,4 +1,4 @@
-# NetScanPRO (netscan_app)
+# NetScanPRO
 
 NetScanPRO is a GUI-based network scanning tool built with Go and the Fyne framework. It provides an intuitive interface for running various network scans using Nmap or Sandmap.
 
