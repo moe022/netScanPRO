@@ -59,5 +59,5 @@ NetScanPRO is a GUI-based network scanning tool built with Go and the Fyne frame
 This project is licensed under the MIT License.
 
 ## Contact
-For support or inquiries, contact [your email or GitHub link].
+For support or inquiries, contact [maxgold222@gmail.com].
 
